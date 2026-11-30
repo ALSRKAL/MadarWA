@@ -154,6 +154,10 @@ sequenceDiagram
 
 **المتطلبات:** Chrome 111+ (أو متصفح Chromium حديث يدعم `world: "MAIN"`)، Node.js 22.12+، npm 10+.
 
+**من إصدار جاهز (بدون Node.js):** نزّل `madarwa-v*.zip` من [صفحة الإصدارات](https://github.com/ALSRKAL/MadarWA/releases/latest) وفك ضغطه، ثم اختر المجلد الناتج في الخطوة 3 بدل `dist/`.
+
+**من المصدر:**
+
 ```bash
 git clone https://github.com/ALSRKAL/MadarWA.git
 cd MadarWA
@@ -488,6 +492,10 @@ sequenceDiagram
 ### Installation
 
 **Requirements:** Chrome 111+ (or a recent Chromium browser supporting `world: "MAIN"`), Node.js 22.12+, npm 10+.
+
+**From a release (no Node.js needed):** download `madarwa-v*.zip` from the [releases page](https://github.com/ALSRKAL/MadarWA/releases/latest), unzip it, and select the unzipped folder in step 3 instead of `dist/`.
+
+**From source:**
 
 ```bash
 git clone https://github.com/ALSRKAL/MadarWA.git
